@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Test - Fulrani Website</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'fulrani': {
+                            'primary': '#0A400C',
+                            'primary-light': '#1a5a1e',
+                            'primary-dark': '#052806',
+                            'secondary': '#CADCAE',
+                            'secondary-light': '#E8F5E8',
+                            'secondary-dark': '#B8D4BA',
+                            'accent': '#2D5A30',
+                            'accent-light': '#4A7C4D',
+                            'accent-dark': '#1E3D21',
+                        }
+                    },
+                    fontFamily: {
+                        'kanit': ['Kanit', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Existing Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="footer.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-kanit">
+    <!-- Test Section -->
+    <div class="min-h-screen bg-fulrani-secondary-light py-20">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-fulrani-primary mb-4">
+                    🎉 Tailwind CSS Integration Test
+                </h1>
+                <p class="text-xl text-fulrani-accent-light">
+                    Your existing styles are preserved, and Tailwind CSS is now available!
+                </p>
+            </div>
+            
+            <!-- Test Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Card 1: Tailwind Only -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-fulrani-secondary-dark">
+                    <div class="w-16 h-16 bg-gradient-to-br from-fulrani-primary to-fulrani-accent rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🎨</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-fulrani-primary mb-3">Tailwind CSS</h3>
+                    <p class="text-fulrani-accent-light">This card uses only Tailwind CSS classes for styling.</p>
+                </div>
+                
+                <!-- Card 2: Mixed Styling -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-fulrani-secondary-dark">
+                    <div class="w-16 h-16 bg-gradient-to-br from-fulrani-primary to-fulrani-accent rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🔄</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-fulrani-primary mb-3">Mixed Approach</h3>
+                    <p class="text-fulrani-accent-light">You can use both existing CSS and Tailwind classes together.</p>
+                </div>
+                
+                <!-- Card 3: Custom Colors -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-fulrani-secondary-dark">
+                    <div class="w-16 h-16 bg-gradient-to-br from-fulrani-primary to-fulrani-accent rounded-2xl flex items-center justify-center mb-4">
+                        <span class="text-white text-2xl">🎯</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-fulrani-primary mb-3">Custom Colors</h3>
+                    <p class="text-fulrani-accent-light">Your Fulrani color palette is available as Tailwind classes.</p>
+                </div>
+            </div>
+            
+            <!-- Color Palette Test -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-fulrani-secondary-dark">
+                <h2 class="text-2xl font-bold text-fulrani-primary mb-6 text-center">Fulrani Color Palette</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-primary rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Primary</p>
+                        <p class="text-xs text-gray-500">#0A400C</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-primary-light rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Primary Light</p>
+                        <p class="text-xs text-gray-500">#1a5a1e</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-secondary rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Secondary</p>
+                        <p class="text-xs text-gray-500">#CADCAE</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-secondary-light rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Secondary Light</p>
+                        <p class="text-xs text-gray-500">#E8F5E8</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-accent rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Accent</p>
+                        <p class="text-xs text-gray-500">#2D5A30</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-accent-light rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Accent Light</p>
+                        <p class="text-xs text-gray-500">#4A7C4D</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-fulrani-accent-dark rounded-lg mx-auto mb-2"></div>
+                        <p class="text-sm text-fulrani-primary font-medium">Accent Dark</p>
+                        <p class="text-xs text-gray-500">#1E3D21</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Usage Examples -->
+            <div class="mt-12 bg-fulrani-primary text-white p-8 rounded-2xl">
+                <h2 class="text-2xl font-bold mb-6 text-center">Usage Examples</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Available Classes:</h3>
+                        <ul class="space-y-2 text-fulrani-secondary">
+                            <li><code class="bg-black/20 px-2 py-1 rounded">bg-fulrani-primary</code></li>
+                            <li><code class="bg-black/20 px-2 py-1 rounded">text-fulrani-secondary</code></li>
+                            <li><code class="bg-black/20 px-2 py-1 rounded">border-fulrani-accent</code></li>
+                            <li><code class="bg-black/20 px-2 py-1 rounded">hover:bg-fulrani-primary-light</code></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Benefits:</h3>
+                        <ul class="space-y-2 text-fulrani-secondary">
+                            <li>✅ Faster development</li>
+                            <li>✅ Consistent spacing</li>
+                            <li>✅ Responsive design</li>
+                            <li>✅ Custom color palette</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

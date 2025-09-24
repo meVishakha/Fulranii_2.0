@@ -1,0 +1,23 @@
+{
+  "name": "fulrani-website",
+  "version": "1.0.0",
+  "description": "Fulrani Advertising Website with Tailwind CSS",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "keywords": [
+    "advertising",
+    "website",
+    "tailwindcss",
+    "fulrani"
+  ],
+  "author": "Fulrani Team",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  }
+}
